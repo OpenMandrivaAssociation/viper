@@ -2,10 +2,10 @@
 
 Name: viper
 Version: 1.13.0
-Release: %{?snapshot:1.%{snapshot}.}1
+Release: %{?snapshot:1.%{snapshot}.}2
 Source0: https://github.com/LeFroid/Viper-Browser/archive/refs/heads/master.tar.gz
 Summary: Lightweight web browser
-URL: https://github.com/0neGal/viper
+URL: https://github.com/LeFroid/Viper-Browser
 License: GPLv3
 Group: Networking/WWW
 BuildRequires: cmake ninja
